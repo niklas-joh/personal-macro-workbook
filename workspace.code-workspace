@@ -1,0 +1,83 @@
+{
+    "folders": [
+        {
+            "name": "📁 VBA Modules",
+            "path": "./Modules"
+        },
+        {
+            "name": "🏗️ VBA Classes",
+            "path": "./Classes" 
+        },
+        {
+            "name": "📋 VBA Forms",
+            "path": "./Forms"
+        },
+        {
+            "name": "🔧 Scripts",
+            "path": "./Scripts"
+        },
+        {
+            "name": "📦 Backups",
+            "path": "./Backups"
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "*.bas": "vb",
+            "*.cls": "vb",
+            "*.frm": "vb"
+        },
+        "files.autoSave": "onDelay",
+        "files.autoSaveDelay": 2000,
+        "editor.formatOnSave": true,
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true,
+        "editor.rulers": [80, 120],
+        "workbench.colorCustomizations": {
+            "titleBar.activeBackground": "#FD5108",
+            "titleBar.activeForeground": "#FFFFFF",
+            "statusBar.background": "#FD5108",
+            "statusBar.foreground": "#FFFFFF"
+        },
+        "todo-tree.highlights.defaultHighlight": {
+            "foreground": "#FD5108"
+        },
+        "terminal.integrated.env.windows": {
+            "VBA_DEV_MODE": "1"
+        }
+    },
+    "extensions": {
+        "recommendations": [
+            "spences10.vba",
+            "eamodio.gitlens",
+            "gruntfuggly.todo-tree"
+        ]
+    },
+    "tasks": {
+        "version": "0.0.1",
+        "tasks": [
+            {
+                "label": "🔄 Quick Sync",
+                "type": "shell",
+                "command": "powershell",
+                "args": ["-ExecutionPolicy", "Bypass", "-File", "./Scripts/vba-sync.ps1"],
+                "group": {
+                    "kind": "build",
+                    "isDefault": true
+                }
+            },
+            {
+                "label": "📤 Export to Excel", 
+                "type": "shell",
+                "command": "powershell",
+                "args": ["-ExecutionPolicy", "Bypass", "-File", "./Scripts/vba-export.ps1"]
+            },
+            {
+                "label": "📥 Import from Files",
+                "type": "shell", 
+                "command": "powershell",
+                "args": ["-ExecutionPolicy", "Bypass", "-File", "./Scripts/vba-import.ps1", "-Force"]
+            }
+        ]
+    }
+}

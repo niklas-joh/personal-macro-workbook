@@ -1,0 +1,34 @@
+# Ignore temporary and backup files
+*.tmp
+*.temp
+~*
+
+# Backup directory
+Backups/
+backups/
+
+# Excel temporary files
+~$*.xl*
+*.xlk
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files (keep .vscode for team sharing)
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# PowerShell execution logs
+*.ps1.log
+
+# Node modules (if any)
+node_modules/
+
+# Personal files
+personal-notes.txt

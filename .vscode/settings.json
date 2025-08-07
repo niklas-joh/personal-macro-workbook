@@ -1,0 +1,35 @@
+{
+    "files.associations": {
+        "*.bas": "vb",
+        "*.cls": "vb", 
+        "*.frm": "vb"
+    },
+    "files.autoSave": "onDelay",
+    "files.autoSaveDelay": 2000,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.wordWrap": "on",
+    "editor.rulers": [80, 120],
+    "editor.minimap.enabled": false,
+    "workbench.colorTheme": "Visual Studio Light",
+    "git.ignoreLimitWarning": true,
+    "files.exclude": {
+        "**/Backups/": true,
+        "**/*.tmp": true
+    },
+    "search.exclude": {
+        "**/Backups/": true
+    },
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell (VBA)": {
+            "path": "powershell.exe",
+            "args": [
+                "-NoExit", 
+                "-Command", 
+                "Write-Host 'VBA Development Terminal' -ForegroundColor Cyan; Write-Host 'Available commands: vba export, vba import, vba sync' -ForegroundColor Gray"
+            ]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "Windows PowerShell"
+}

@@ -1,0 +1,94 @@
+{
+    "VBA Sub Procedure": {
+        "prefix": "sub",
+        "body": [
+            "Sub ${1:ProcedureName}()",
+            "'",
+            "' ${2:Description}",
+            "'",
+            "    ${3:' Code here}",
+            "End Sub"
+        ],
+        "description": "Create a VBA Sub procedure"
+    },
+    
+    "VBA Function": {
+        "prefix": "func", 
+        "body": [
+            "Function ${1:FunctionName}(${2:parameters}) As ${3:ReturnType}",
+            "'",
+            "' ${4:Description}",
+            "'",
+            "    ${5:' Code here}",
+            "    ${1:FunctionName} = ${6:returnValue}",
+            "End Function"
+        ],
+        "description": "Create a VBA Function"
+    },
+    
+    "VBA Class Property": {
+        "prefix": "prop",
+        "body": [
+            "Private m_${1:PropertyName} As ${2:DataType}",
+            "",
+            "Public Property Get ${1:PropertyName}() As ${2:DataType}",
+            "    ${1:PropertyName} = m_${1:PropertyName}",
+            "End Property",
+            "",
+            "Public Property Let ${1:PropertyName}(ByVal value As ${2:DataType})",
+            "    m_${1:PropertyName} = value", 
+            "End Property"
+        ],
+        "description": "Create a VBA class property with getter and setter"
+    },
+    
+    "VBA Error Handling": {
+        "prefix": "errorhandler",
+        "body": [
+            "On Error GoTo ErrorHandler",
+            "",
+            "    ${1:' Main code here}",
+            "",
+            "    Exit ${2|Sub,Function|}",
+            "",
+            "ErrorHandler:",
+            "    ${3:' Error handling code}",
+            "    Debug.Print \"Error: \" & Err.Description",
+            "    ${4:' Cleanup code}"
+        ],
+        "description": "Add error handling pattern"
+    },
+    
+    "VBA Header Comment": {
+        "prefix": "header",
+        "body": [
+            "' ============================================================================",
+            "' ${1:MODULE/PROCEDURE NAME}",
+            "' Purpose: ${2:Description}",
+            "' Author: ${3:Your Name}",
+            "' Date: ${CURRENT_DATE}",
+            "' ============================================================================"
+        ],
+        "description": "Add header comment block"
+    },
+    
+    "VBA Class Initialize": {
+        "prefix": "init",
+        "body": [
+            "Private Sub Class_Initialize()",
+            "    ${1:' Initialization code}",
+            "End Sub"
+        ],
+        "description": "Add Class_Initialize event"
+    },
+    
+    "VBA With Statement": {
+        "prefix": "with",
+        "body": [
+            "With ${1:object}",
+            "    ${2:' Code here}",
+            "End With"
+        ],
+        "description": "Create a With statement"
+    }
+}
